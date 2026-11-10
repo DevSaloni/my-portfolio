@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import './Hero.css';
 import { FaGithub, FaLinkedinIn, FaTwitter, FaEnvelope } from 'react-icons/fa';
+import { SiLeetcode } from 'react-icons/si';
 
 const Hero = () => {
   const [text, setText] = useState('');
@@ -9,7 +10,7 @@ const Hero = () => {
   const [typingSpeed, setTypingSpeed] = useState(150);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
-  const roles = ["Full Stack Developer", "MERN Stack Developer", "Web3/Blockchain Dev"];
+  const roles = ["Full Stack Developer", "React.js / Next.js Developer", "Node.js REST API Dev"];
 
   useEffect(() => {
     const handleTyping = () => {
@@ -68,8 +69,8 @@ const Hero = () => {
           </div>
 
           <p className="description">
-            Full Stack Developer skilled in <span className="highlight">MERN stack</span> and <span className="highlight">Web3</span> technologies.
-            Experienced in building responsive web apps and decentralized applications (dApps) using React, Node.js, MongoDB, and Ethereum.
+            Full Stack Developer skilled in <span className="highlight">React.js</span>, <span className="highlight">Next.js</span>, and <span className="highlight">Node.js</span> REST APIs.
+            Experienced in building responsive web applications with AI integrations, real-time collaboration with Socket.io, and modern database management.
           </p>
 
           <div className="cta-group">
@@ -88,6 +89,7 @@ const Hero = () => {
           <div className="social-links">
             <a href="https://github.com/DevSaloni" target="_blank" rel="noreferrer" className="social-icon-btn" title="GitHub"><FaGithub /></a>
             <a href="https://linkedin.com/in/saloni-pawar-630b23270" target="_blank" rel="noreferrer" className="social-icon-btn" title="LinkedIn"><FaLinkedinIn /></a>
+            <a href="https://leetcode.com/u/Saloni29Pawar/" target="_blank" rel="noreferrer" className="social-icon-btn" title="LeetCode"><SiLeetcode /></a>
             <a href="https://x.com/SaloniPawa56635" target="_blank" rel="noreferrer" className="social-icon-btn" title="Twitter"><FaTwitter /></a>
             <a href="mailto:salonipawar294@gmail.com" target="_blank" rel="noreferrer" className="social-icon-btn" title="Email"><FaEnvelope /></a>
           </div>
@@ -104,7 +106,7 @@ const Hero = () => {
                 <code>
                   <span className="k">const</span> <span className="v">developer</span> = <span className="b">{`{`}</span>{'\n'}
                   {'  '}name: <span className="s">"Saloni"</span>,{'\n'}
-                  {'  '}skills: [<span className="s">"MERN"</span>, <span className="s">"JavaScript"</span>, <span className="s">"Web3"</span>],{'\n'}
+                  {'  '}skills: [<span className="s">"React.js"</span>, <span className="s">"Node.js"</span>, <span className="s">"Next.js"</span>],{'\n'}
                   {'  '}hardWorker: <span className="k">true</span>{'\n'}
                   <span className="b">{`}`}</span>;
                 </code>

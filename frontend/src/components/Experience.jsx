@@ -7,14 +7,14 @@ const experienceData = [
     {
         id: 1,
         role: "Full Stack Development Intern",
-        company: "Techkrate (LURP Technologies)",
+        company: "Techkrate (LURP Technologies Pvt. Ltd.)",
         companyLink: "https://www.techkrate.com/",
         logo: "/techkrate-logo.jpeg",
-        duration: "Jan 2026 – Present",
+        duration: "Jan 2026 – Apr 2026",
         description: [
-            "Developed responsive and user-friendly web applications using HTML, CSS, JavaScript, and React.js / Next.js by converting Figma UI/UX designs into pixel-perfect, functional interfaces.",
-            "Integrated frontend components with backend APIs for dynamic data rendering while ensuring cross-browser compatibility and mobile responsiveness.",
-            "Debugged, tested, and optimized web applications for performance and scalability, collaborating with engineering and design teams in a product-driven development environment."
+            "Converted Figma UI/UX designs into responsive React.js and Next.js interfaces, building reusable components and mobile-friendly layouts.",
+            "Integrated frontend components with backend REST APIs for dynamic data rendering, authentication flows, and responsive user workflows.",
+            "Optimized the company website for SEO by improving page metadata, titles, descriptions, and site structure; registered and verified the site in Google Search Console to monitor indexing and search performance."
         ]
     }
 ];

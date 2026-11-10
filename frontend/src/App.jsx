@@ -11,6 +11,7 @@ import Projects from './components/Projects';
 import Contact from './components/Contact';
 
 import Experience from './components/Experience';
+import Certifications from './components/Certifications';
 import ResumeModal from './components/ResumeModal';
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
         <Skill />
         <Experience />
         <Projects />
+        <Certifications />
         <Contact />
       </main>
       <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />

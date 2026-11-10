@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c1b"/>
+      <stop offset="50%" stop-color="#191332"/>
+      <stop offset="100%" stop-color="#0b0816"/>
+    </linearGradient>
+    <linearGradient id="primaryGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff007f"/>
+      <stop offset="50%" stop-color="#7928ca"/>
+      <stop offset="100%" stop-color="#4285f4"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+
+  <!-- Decorative Grid Overlay -->
+  <g stroke="rgba(255, 255, 255, 0.04)" stroke-width="1">
+    <line x1="0" y1="75" x2="800" y2="75"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="100" y1="0" x2="100" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="300" y1="0" x2="300" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="500" y1="0" x2="500" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+    <line x1="700" y1="0" x2="700" y2="450"/>
+  </g>
+
+  <!-- Glowing Orb Background -->
+  <circle cx="400" cy="225" r="160" fill="rgba(255, 0, 127, 0.12)" filter="url(#glow)"/>
+  <circle cx="430" cy="210" r="130" fill="rgba(66, 133, 244, 0.14)" filter="url(#glow)"/>
+
+  <!-- AI Badge -->
+  <rect x="290" y="80" width="220" height="34" rx="17" fill="rgba(255, 255, 255, 0.07)" stroke="rgba(255, 0, 127, 0.4)" stroke-width="1.5"/>
+  <text x="400" y="102" fill="#ff79b0" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5">✦ GOOGLE AI STUDIO</text>
+
+  <!-- Main Title -->
+  <text x="400" y="185" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="44" font-weight="800" text-anchor="middle" letter-spacing="-0.5">
+    FormSaathi <tspan fill="url(#primaryGlow)">AI</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="225" fill="#e2e8f0" font-family="'Poppins', sans-serif" font-size="19" font-weight="500" text-anchor="middle">
+    फॉर्मसाथी AI • Your Voice Guide to Forms
+  </text>
+
+  <!-- Multilingual & Features Pill Badges -->
+  <g transform="translate(400, 280)">
+    <!-- Pill 1: Multimodal Vision -->
+    <rect x="-240" y="0" width="150" height="32" rx="16" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.1)"/>
+    <text x="-165" y="20" fill="#a0aec0" font-family="'Poppins', sans-serif" font-size="12" font-weight="500" text-anchor="middle">📷 Visual Form AI</text>
+
+    <!-- Pill 2: Multilingual Voice -->
+    <rect x="-75" y="0" width="150" height="32" rx="16" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.1)"/>
+    <text x="0" y="20" fill="#a0aec0" font-family="'Poppins', sans-serif" font-size="12" font-weight="500" text-anchor="middle">🎙️ Voice Guide</text>
+
+    <!-- Pill 3: Languages -->
+    <rect x="90" y="0" width="150" height="32" rx="16" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.1)"/>
+    <text x="165" y="20" fill="#a0aec0" font-family="'Poppins', sans-serif" font-size="12" font-weight="500" text-anchor="middle">🌐 मराठी • हिंदी • EN</text>
+  </g>
+
+  <!-- AI Voice Waves Animation Graphic -->
+  <g transform="translate(400, 360)" fill="url(#primaryGlow)">
+    <rect x="-60" y="-8" width="4" height="16" rx="2" opacity="0.6"/>
+    <rect x="-48" y="-16" width="4" height="32" rx="2" opacity="0.8"/>
+    <rect x="-36" y="-24" width="4" height="48" rx="2"/>
+    <rect x="-24" y="-12" width="4" height="24" rx="2" opacity="0.7"/>
+    <rect x="-12" y="-30" width="4" height="60" rx="2"/>
+    <rect x="0" y="-38" width="4" height="76" rx="2"/>
+    <rect x="12" y="-28" width="4" height="56" rx="2"/>
+    <rect x="24" y="-14" width="4" height="28" rx="2" opacity="0.7"/>
+    <rect x="36" y="-22" width="4" height="44" rx="2"/>
+    <rect x="48" y="-15" width="4" height="30" rx="2" opacity="0.8"/>
+    <rect x="60" y="-8" width="4" height="16" rx="2" opacity="0.6"/>
+  </g>
+</svg>
+

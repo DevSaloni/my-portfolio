@@ -2,6 +2,7 @@ import React from 'react';
 import './Contact.css';
 import SectionHeader from './SectionHeader';
 import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
+import { SiLeetcode } from 'react-icons/si';
 import Swal from 'sweetalert2';
 
 const Contact = () => {
@@ -60,9 +61,10 @@ const Contact = () => {
             <div className="contact-socials">
               <h4 className="font-mono">Follow me</h4>
               <div className="social-icons-wrapper">
-                <a href="https://github.com/DevSaloni" target="_blank" rel="noreferrer" className="contact-social-btn"><FaGithub /></a>
-                <a href="https://linkedin.com/in/saloni-pawar-630b23270" target="_blank" rel="noreferrer" className="contact-social-btn"><FaLinkedin /></a>
-                <a href="https://x.com/SaloniPawa56635" target="_blank" rel="noreferrer" className="contact-social-btn"><FaTwitter /></a>
+                <a href="https://github.com/DevSaloni" target="_blank" rel="noreferrer" className="contact-social-btn" title="GitHub"><FaGithub /></a>
+                <a href="https://linkedin.com/in/saloni-pawar-630b23270" target="_blank" rel="noreferrer" className="contact-social-btn" title="LinkedIn"><FaLinkedin /></a>
+                <a href="https://leetcode.com/u/Saloni29Pawar/" target="_blank" rel="noreferrer" className="contact-social-btn" title="LeetCode"><SiLeetcode /></a>
+                <a href="https://x.com/SaloniPawa56635" target="_blank" rel="noreferrer" className="contact-social-btn" title="Twitter"><FaTwitter /></a>
               </div>
             </div>
           </div>

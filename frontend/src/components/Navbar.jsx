@@ -12,7 +12,7 @@ const Navbar = () => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
 
-      const sections = ["home", "about", "skills", "experience", "projects", "contact"];
+      const sections = ["home", "about", "skills", "experience", "projects", "certifications", "contact"];
       const scrollY = window.pageYOffset;
 
       sections.forEach((current) => {
@@ -55,7 +55,7 @@ const Navbar = () => {
         </button>
 
         <ul className={`nav-links ${isMenuOpen ? "active" : ""}`}>
-          {["home", "about", "skills", "experience", "projects", "contact"].map((item) => (
+          {["home", "about", "skills", "experience", "projects", "certifications", "contact"].map((item) => (
             <li key={item}>
               <button
                 className={`nav-btn ${activeSection === item ? "active" : ""}`}
